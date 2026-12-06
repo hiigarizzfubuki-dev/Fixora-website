@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIXORA — Computer Care &amp; Network Support | SMKN 4 Bandung</title>
+  <meta name="description" content="Penyedia jasa perawatan komputer dan dukungan jaringan di lingkungan SMKN 4 Bandung yang mengutamakan pemeriksaan akurat, transparansi biaya, dan keamanan perangkat pelanggan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda FIXORA">
+        <span class="brand-name">FIXORA</span>
+        <span class="brand-sub">Computer Care &amp; Network Support</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+        <a href="#beranda" class="nav-link">Beranda</a>
+        <a href="#layanan" class="nav-link">Layanan</a>
+        <a href="#harga" class="nav-link">Harga</a>
+        <a href="#sop" class="nav-link">Alur SOP</a>
+        <a href="#tim" class="nav-link">Tim Kami</a>
+        <a href="#pesan" class="btn btn-primary nav-cta-mobile">Ajukan Layanan</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#pesan" class="btn btn-primary nav-cta-desktop">Ajukan Layanan</a>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Hero Section -->
+    <section class="hero section" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Layanan IT &amp; Jaringan SMKN 4 Bandung</span>
+          <h1 class="hero-title">Reliable Care, Smarter Connection.</h1>
+          <p class="hero-desc">
+            Penyedia jasa perawatan komputer dan dukungan jaringan di lingkungan SMKN 4 Bandung yang mengutamakan pemeriksaan akurat, transparansi biaya, dan keamanan perangkat pelanggan.
+          </p>
+          <div class="hero-actions">
+            <a href="#pesan" class="btn btn-primary">Pesan Layanan Sekarang</a>
+            <a href="#layanan" class="btn btn-secondary">Lihat Daftar Layanan</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Keunggulan Layanan FIXORA">
+          <div class="hero-card-header">
+            <span class="mono-label">STANDAR LAYANAN</span>
+            <h2 class="hero-card-title">4 Keunggulan Layanan FIXORA</h2>
+          </div>
+          <ul class="advantage-list">
+            <li class="advantage-item">
+              <span class="mono-step">01</span>
+              <div>
+                <h3>Pemeriksaan Sebelum Pengerjaan</h3>
+                <p>Identifikasi penyebab gangguan terlebih dahulu agar tindakan tepat sasaran.</p>
+              </div>
+            </li>
+            <li class="advantage-item">
+              <span class="mono-step">02</span>
+              <div>
+                <h3>Transparansi Biaya &amp; Tindakan</h3>
+                <p>Penjelasan kondisi perangkat, solusi, dan estimasi biaya disampaikan sebelum pengerjaan dimulai.</p>
+              </div>
+            </li>
+            <li class="advantage-item">
+              <span class="mono-step">03</span>
+              <div>
+                <h3>Pelayanan Bertanggung Jawab</h3>
+                <p>Menjaga keamanan perangkat serta data pelanggan dengan dokumentasi pengerjaan yang jelas.</p>
+              </div>
+            </li>
+            <li class="advantage-item">
+              <span class="mono-step">04</span>
+              <div>
+                <h3>Layanan Terpadu</h3>
+                <p>Menggabungkan perawatan perangkat (Computer Care) dan dukungan konektivitas (Network Support) dalam satu layanan.</p>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+    <!-- 3. Layanan Utama -->
+    <section class="section section-alt" id="layanan">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-label">KATALOG LAYANAN</span>
+          <h2 class="section-title">Layanan Utama FIXORA</h2>
+          <p class="section-subtitle">
+            Pilih kategori layanan sesuai kebutuhan perangkat komputer atau jaringan Anda.
+          </p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Kategori Layanan">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" aria-controls="panel-computer" id="tab-computer" data-tab="computer">
+            Computer Care (6 Layanan)
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-network" id="tab-network" data-tab="network">
+            Network Support (6 Layanan)
+          </button>
+        </div>
+
+        <div class="tab-panel active" id="panel-computer" role="tabpanel" aria-labelledby="tab-computer">
+          <div class="services-grid">
+            <article class="card service-card">
+              <span class="mono-code">CC-01</span>
+              <h3>Pemeriksaan dan Diagnosis Perangkat</h3>
+              <p>Memeriksa kondisi perangkat dan mengidentifikasi sumber penurunan performa.</p>
+            </article>
+            <article class="card service-card">
+              <span class="mono-code">CC-02</span>
+              <h3>Optimasi Performa Komputer</h3>
+              <p>Pengelolaan aplikasi startup, pembersihan file sementara, dan penyesuaian sistem.</p>
+            </article>
+            <article class="card service-card">
+              <span class="mono-code">CC-03</span>
+              <h3>Pembersihan dan Perawatan Perangkat</h3>
+              <p>Pembersihan fisik bagian luar dan perawatan komponen sesuai standar keamanan.</p>
+            </article>
+            <article class="card service-card">
+              <span class="mono-code">CC-04</span>
+              <h3>Troubleshooting Software</h3>
+              <p>Penanganan error sistem operasi, aplikasi crash, dan gangguan perangkat lunak.</p>
+            </article>
+            <article class="card service-card">
+              <span class="mono-code">CC-05</span>
+              <h3>Instalasi Sistem Operasi &amp; Aplikasi</h3>
+              <p>Instalasi ulang Windows dan pemasangan aplikasi produktivitas sesuai kebutuhan.</p>
+            </article>
+            <article class="card service-card">
+              <span class="mono-code">CC-06</span>
+              <h3>Pemeriksaan &amp; Rekomendasi Upgrade</h3>
+              <p>Analisis kebutuhan peningkatan RAM atau penyimpanan (SSD) sesuai kondisi laptop/PC.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="panel-network" role="tabpanel" aria-labelledby="tab-network" hidden>
+          <div class="services-grid">
+            <article class="card service-card">
+              <span class="mono-code">NS-01</span>
+              <h3>Troubleshooting Koneksi Internet &amp; Wi-Fi</h3>
+              <p>Identifikasi penyebab koneksi terputus atau lambat pada perangkat maupun jaringan lokal.</p>
+            </article>
+            <article class="card service-card">
+              <span class="mono-code">NS-02</span>
+              <h3>Konfigurasi Router &amp; Access Point</h3>
+              <p>Pengaturan dasar router, nama SSID, keamanan jaringan Wi-Fi, dan manajemen akses.</p>
+            </article>
+            <article class="card service-card">
+              <span class="mono-code">NS-03</span>
+              <h3>Konfigurasi MikroTik</h3>
+              <p>Pengaturan dasar MikroTik RouterBoard sesuai kebutuhan jaringan lokal.</p>
+            </article>
+            <article class="card service-card">
+              <span class="mono-code">NS-04</span>
+              <h3>Konfigurasi IP Address</h3>
+              <p>Pengaturan IP Address, subnet mask, gateway, dan DNS pada perangkat jaringan.</p>
+            </article>
+            <article class="card service-card">
+              <span class="mono-code">NS-05</span>
+              <h3>Instalasi &amp; Pengujian Kabel LAN</h3>
+              <p>Pemasangan, terminasi konektor RJ45, dan pengujian konektivitas menggunakan LAN tester.</p>
+            </article>
+            <article class="card service-card">
+              <span class="mono-code">NS-06</span>
+              <h3>Pemeriksaan Jaringan Lokal</h3>
+              <p>Pengecekan kestabilan koneksi antarperangkat dalam jaringan lokal.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 4. Estimasi Daftar Harga -->
+    <section class="section" id="harga">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-label">TRANSPARANSI BIAYA</span>
+          <h2 class="section-title">Estimasi Daftar Harga</h2>
+          <p class="section-subtitle">
+            Rincian estimasi biaya layanan Computer Care dan Network Support.
+          </p>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th scope="col">Nama Layanan</th>
+                <th scope="col">Kategori</th>
+                <th scope="col" class="text-right">Estimasi Biaya</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Pemeriksaan &amp; Diagnosis Awal</td>
+                <td><span class="cat-tag">Computer Care</span></td>
+                <td class="text-right mono-price">Gratis / Rp 10.000</td>
+              </tr>
+              <tr>
+                <td>Optimasi Performa &amp; Pembersihan File Sistem</td>
+                <td><span class="cat-tag">Computer Care</span></td>
+                <td class="text-right mono-price">Rp 25.000</td>
+              </tr>
+              <tr>
+                <td>Pembersihan Fisik Laptop / PC (Maintenance)</td>
+                <td><span class="cat-tag">Computer Care</span></td>
+                <td class="text-right mono-price">Rp 35.000</td>
+              </tr>
+              <tr>
+                <td>Instalasi Aplikasi Standar (Paket)</td>
+                <td><span class="cat-tag">Computer Care</span></td>
+                <td class="text-right mono-price">Rp 20.000</td>
+              </tr>
+              <tr>
+                <td>Instalasi Ulang Windows + Driver Dasar</td>
+                <td><span class="cat-tag">Computer Care</span></td>
+                <td class="text-right mono-price">Rp 50.000</td>
+              </tr>
+              <tr>
+                <td>Troubleshooting Koneksi Wi-Fi / Konfigurasi IP &amp; Router Dasar</td>
+                <td><span class="cat-tag cat-tag-net">Network Support</span></td>
+                <td class="text-right mono-price">Rp 30.000</td>
+              </tr>
+              <tr>
+                <td>Pembuatan / Terminasi Kabel LAN (Per Titik, Jasa)</td>
+                <td><span class="cat-tag cat-tag-net">Network Support</span></td>
+                <td class="text-right mono-price">Rp 15.000</td>
+              </tr>
+              <tr>
+                <td>Konfigurasi Dasar MikroTik</td>
+                <td><span class="cat-tag cat-tag-net">Network Support</span></td>
+                <td class="text-right mono-price">Mulai Rp 50.000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="notice-box" role="note">
+          <strong>Catatan Penting:</strong> Harga di atas merupakan estimasi awal. Biaya akhir ditentukan setelah pemeriksaan atau diagnosis perangkat selesai dilakukan dan telah disetujui oleh pelanggan sebelum pengerjaan dimulai.
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Alur Pelayanan / SOP -->
+    <section class="section section-alt" id="sop">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-label">STANDAR OPERASIONAL</span>
+          <h2 class="section-title">Alur Pelayanan (7 Tahapan SOP)</h2>
+          <p class="section-subtitle">
+            Setiap permintaan layanan diproses secara terstruktur dari penerimaan hingga garansi.
+          </p>
+        </div>
+
+        <ol class="sop-grid">
+          <li class="card sop-card">
+            <span class="mono-step-lg">01</span>
+            <h3>Penerimaan Permintaan Jasa</h3>
+            <p>Pelanggan mengisi formulir permintaan melalui website atau menghubungi WhatsApp CS.</p>
+          </li>
+          <li class="card sop-card">
+            <span class="mono-step-lg">02</span>
+            <h3>Konsultasi Awal &amp; Penjadwalan</h3>
+            <p>Tim CS mengonfirmasi keluhan dan menentukan jadwal pemeriksaan perangkat atau lokasi.</p>
+          </li>
+          <li class="card sop-card">
+            <span class="mono-step-lg">03</span>
+            <h3>Pemeriksaan &amp; Diagnosis</h3>
+            <p>Teknisi memeriksa perangkat/jaringan untuk menemukan akar masalah.</p>
+          </li>
+          <li class="card sop-card">
+            <span class="mono-step-lg">04</span>
+            <h3>Penawaran Biaya &amp; Persetujuan</h3>
+            <p>Teknisi menyampaikan rekomendasi tindakan, estimasi biaya, dan waktu pengerjaan untuk disetujui pelanggan.</p>
+          </li>
+          <li class="card sop-card">
+            <span class="mono-step-lg">05</span>
+            <h3>Pelaksanaan Pekerjaan</h3>
+            <p>Teknisi mengerjakan perbaikan/konfigurasi sesuai SOP dengan menjaga keamanan data pelanggan.</p>
+          </li>
+          <li class="card sop-card">
+            <span class="mono-step-lg">06</span>
+            <h3>Pengujian &amp; Penyerahan Hasil</h3>
+            <p>Pengujian fungsi bersama pelanggan disertai penjelasan hasil pengerjaan.</p>
+          </li>
+          <li class="card sop-card">
+            <span class="mono-step-lg">07</span>
+            <h3>Pembayaran &amp; Garansi Layanan</h3>
+            <p>Penyelesaian pembayaran dengan bukti transaksi serta ketentuan garansi untuk keluhan yang sama.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <!-- 6. Tentang & Struktur Tim -->
+    <section class="section" id="tim">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-label">PROFIL &amp; ORGANISASI</span>
+          <h2 class="section-title">Tentang &amp; Struktur Tim FIXORA</h2>
+          <p class="section-subtitle">
+            Kelompok 4 — SMKN 4 Bandung.
+          </p>
+        </div>
+
+        <div class="vision-mission-grid">
+          <div class="card vm-card">
+            <span class="mono-label">VISI</span>
+            <h3>Arah Layanan Kami</h3>
+            <p>
+              Menjadi penyedia jasa perawatan komputer dan dukungan jaringan yang terpercaya dengan mengutamakan kualitas pengerjaan, ketepatan solusi, dan kepuasan pelanggan.
+            </p>
+          </div>
+          <div class="card vm-card">
+            <span class="mono-label">MISI</span>
+            <h3>Komitmen Kerja Kami</h3>
+            <ol class="mission-list">
+              <li>Menyediakan layanan perawatan dan troubleshooting komputer serta jaringan sesuai kebutuhan pelanggan.</li>
+              <li>Mengembangkan kemampuan anggota melalui pengalaman praktik dan penerapan standar kerja.</li>
+              <li>Membangun kepercayaan pelanggan melalui pelayanan yang transparan, teliti, komunikatif, dan profesional.</li>
+              <li>Mengembangkan usaha secara bertahap dengan memperluas jangkauan layanan dan target pasar.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="team-grid">
+          <article class="card team-card">
+            <span class="mono-code">01 / PIMPINAN</span>
+            <h3>CEO / Direktur</h3>
+            <p class="team-member">Anggota 1</p>
+            <p class="team-role-desc">Koordinasi keseluruhan usaha, kebijakan bisnis, dan relasi eksternal.</p>
+          </article>
+          <article class="card team-card">
+            <span class="mono-code">02 / TEKNIS</span>
+            <h3>Manajer Teknis</h3>
+            <p class="team-member">Anggota 2</p>
+            <p class="team-role-desc">Pembagian tugas teknisi, pengawasan SOP, dan penanganan masalah teknis kompleks.</p>
+          </article>
+          <article class="card team-card">
+            <span class="mono-code">03 / HARDWARE &amp; OS</span>
+            <h3>Teknisi Computer Care</h3>
+            <p class="team-member">Anggota 3</p>
+            <p class="team-role-desc">Diagnosis, perawatan, optimasi, instalasi, dan troubleshooting laptop/PC.</p>
+          </article>
+          <article class="card team-card">
+            <span class="mono-code">04 / JARINGAN</span>
+            <h3>Teknisi Network Support</h3>
+            <p class="team-member">Anggota 4</p>
+            <p class="team-role-desc">Konfigurasi IP, router, access point, MikroTik, dan troubleshooting jaringan.</p>
+          </article>
+          <article class="card team-card">
+            <span class="mono-code">05 / KEUANGAN</span>
+            <h3>Manajer Keuangan</h3>
+            <p class="team-member">Anggota 5</p>
+            <p class="team-role-desc">Pengelolaan modal, pencatatan transaksi, perhitungan biaya, dan laporan keuangan.</p>
+          </article>
+          <article class="card team-card">
+            <span class="mono-code">06 / LAYANAN PELANGGAN</span>
+            <h3>Staf Pemasaran / Customer Service</h3>
+            <p class="team-member">Anggota 6</p>
+            <p class="team-role-desc">Promosi layanan, penerimaan pesanan website/WA, dan komunikasi pelanggan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- 7. Formulir Permintaan Jasa -->
+    <section class="section section-alt" id="pesan">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-label">PENGAJUAN LAYANAN</span>
+          <h2 class="section-title">Formulir Permintaan Jasa</h2>
+          <p class="section-subtitle">
+            Isi detail perangkat dan keluhan Anda. Pesanan akan langsung disusun untuk dikirim ke WhatsApp Customer Service FIXORA.
+          </p>
+        </div>
+
+        <div class="form-container card">
+          <form id="serviceForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="nama">Nama Pelanggan <span class="required">*</span></label>
+                <input type="text" id="nama" name="nama" placeholder="Contoh: Budi Santoso" required>
+              </div>
+
+              <div class="form-group">
+                <label for="instansi">Kelas / Instansi <span class="required">*</span></label>
+                <input type="text" id="instansi" name="instansi" placeholder="Contoh: XI TKJ 2 / Guru SMKN 4 Bandung" required>
+              </div>
+
+              <div class="form-group">
+                <label for="whatsapp">Nomor WhatsApp <span class="required">*</span></label>
+                <input type="tel" id="whatsapp" name="whatsapp" placeholder="Contoh: 081234567890" required>
+              </div>
+
+              <div class="form-group">
+                <label for="kategori">Kategori Layanan <span class="required">*</span></label>
+                <select id="kategori" name="kategori" required>
+                  <option value="">-- Pilih Kategori Layanan --</option>
+                  <option value="Computer Care">Computer Care (Laptop / PC)</option>
+                  <option value="Network Support">Network Support (Jaringan / Wi-Fi / LAN)</option>
+                </select>
+              </div>
+
+              <div class="form-group form-group-full">
+                <label for="perangkat">Jenis Perangkat <span class="required">*</span></label>
+                <input type="text" id="perangkat" name="perangkat" placeholder="Contoh: Laptop Asus VivoBook / Router TP-Link / PC Lab" required>
+              </div>
+
+              <div class="form-group form-group-full">
+                <label for="keluhan">Deskripsi Keluhan <span class="required">*</span></label>
+                <textarea id="keluhan" name="keluhan" rows="4" placeholder="Jelaskan kendala yang dialami secara singkat dan jelas..." required></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Kirim Permintaan via WhatsApp</button>
+            </div>
+          </form>
+
+          <div id="formConfirmation" class="confirmation-box" hidden aria-live="polite">
+            <div class="confirmation-header">
+              <span class="mono-label">KONFIRMASI PESANAN</span>
+              <h3>Permintaan Jasa Berhasil Disiapkan</h3>
+            </div>
+            <p>
+              Terima kasih. Format pesan WhatsApp telah disusun. Klik tombol di bawah jika jendela WhatsApp tidak terbuka secara otomatis.
+            </p>
+            <pre id="waPreview" class="wa-preview"></pre>
+            <div class="confirmation-actions">
+              <a id="waDirectLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Buka WhatsApp Sekarang</a>
+              <button type="button" id="resetFormBtn" class="btn btn-secondary">Buat Permintaan Baru</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">FIXORA</span>
+        <span class="brand-sub">Computer Care &amp; Network Support</span>
+        <p class="footer-desc">
+          Reliable Care, Smarter Connection. Layanan perawatan komputer dan dukungan jaringan yang transparan dan profesional.
+        </p>
+      </div>
+
+      <div class="footer-info">
+        <h4>Area Operasional</h4>
+        <p>Lingkungan SMKN 4 Bandung &amp; Sekitarnya</p>
+        <p class="footer-meta">Kelompok 4 — Praktik Kewirausahaan</p>
+      </div>
+
+      <div class="footer-nav">
+        <h4>Navigasi Cepat</h4>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#harga">Estimasi Harga</a></li>
+          <li><a href="#sop">Alur SOP</a></li>
+          <li><a href="#tim">Tim Kami</a></li>
+          <li><a href="#pesan">Ajukan Layanan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 FIXORA — Computer Care &amp; Network Support. SMKN 4 Bandung.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
