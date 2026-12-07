@@ -1,10 +1,10 @@
+const FIXORA_WA_NUMBER = "6288802337344";
+
 /* ==========================================================================
    FIXORA — Interactive Script
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // Nomor WhatsApp resmi CS FIXORA (ganti dengan nomor aktif jika diperlukan)
-  const FIXORA_WA_NUMBER = '6281234567890';
 
   /* 1. Hamburger Menu untuk Layar HP */
   const hamburgerBtn = document.getElementById('hamburgerBtn');
@@ -81,12 +81,12 @@ document.addEventListener('DOMContentLoaded', () => {
         'Halo Tim CS FIXORA,',
         'Saya ingin mengajukan permintaan layanan dengan detail berikut:',
         '',
-        `Nama Pelanggan : ${nama}`,
-        `Kelas/Instansi : ${instansi}`,
-        `Nomor WhatsApp : ${whatsapp}`,
-        `Kategori       : ${kategori}`,
-        `Jenis Perangkat: ${perangkat}`,
-        `Deskripsi Keluhan:`,
+        `Nama Pelanggan       : ${nama}`,
+        `Kelas/Instansi       : ${instansi}`,
+        `No. WhatsApp Pelanggan: ${whatsapp}`,
+        `Kategori Layanan     : ${kategori}`,
+        `Jenis Perangkat      : ${perangkat}`,
+        `Keluhan              :`,
         keluhan,
         '',
         'Mohon informasi jadwal pemeriksaan. Terima kasih.'
