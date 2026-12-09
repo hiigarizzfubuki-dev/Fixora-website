@@ -122,4 +122,11 @@ document.addEventListener('DOMContentLoaded', () => {
       formConfirmation.hidden = true;
     });
   }
+
+  /* 4. Tombol Mengambang WhatsApp (Chat Sekarang) */
+  const floatingWaBtn = document.getElementById('floatingWaBtn');
+  if (floatingWaBtn) {
+    const greeting = "Halo Tim CS FIXORA, saya ingin bertanya-tanya mengenai layanan Computer Care / Network Support.";
+    floatingWaBtn.href = `https://wa.me/${FIXORA_WA_NUMBER}?text=${encodeURIComponent(greeting)}`;
+  }
 });
